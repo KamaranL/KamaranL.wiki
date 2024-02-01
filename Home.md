@@ -1,8 +1,5 @@
-# KamaranL
-
-- [KamaranL](#kamaranl)
-  - [Validation](#validation)
-    - [Scripts](#scripts)
+- [Validation](#validation)
+  - [Scripts](#scripts)
 
 ## Validation
 
