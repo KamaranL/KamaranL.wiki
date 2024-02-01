@@ -1,9 +1,6 @@
-- [Validation](#validation)
-  - [Scripts](#scripts)
+# Validation
 
-## Validation
-
-### Scripts
+## Scripts
 
 Feel free to validate the signature included with any of my scripts for your peace of mind.
 
